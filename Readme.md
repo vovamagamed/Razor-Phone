@@ -1,4 +1,76 @@
 
+
+
+
+
+
+
+
+
+
+
+
+
+# 🔪 RAZOR PHONE v5.0
+
+**Android qurilmalarni boshqarish va sinov qilish uchun kuchli vosita**
+
+[![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![Version](https://img.shields.io/badge/Version-5.0-red.svg)](https://github.com)
+[![Python](https://img.shields.io/badge/Python-3.8+-green.svg)](https://python.org)
+
+---
+
+## 📌 HAQIDA
+
+Razor Phone - Android qurilmalarni Wi-Fi orqali boshqarish, ma'lumot olish va messengerlarni klonlash uchun mo'ljallangan vosita. Dastur **faqat ta'lim maqsadlarida** ishlatilishi kerak.
+
+### Asosiy muallif
+- **Mohd Azeem** (github.com/AzeemIdrisi) - Original PhoneSploit Pro muallifi
+
+### Kuchaytirgan
+- **Cyber Razor** - Qo'shimcha funksiyalar va UI yangilanishlari
+
+---
+
+## ⚡ XUSUSIYATLAR
+
+| № | Funksiya | Tavsif |
+|---|----------|--------|
+| 01 | 📱 Wi-Fi ulanish | Telefonga simsiz ulanish |
+| 02 | 📸 Skrinshot | Ekrandan rasm olish |
+| 03 | 🎥 Ekran yozish | Video yozib olish |
+| 04 | 🖥️ Ekran aks ettirish | Scrcpy orqali |
+| 05 | 🎵 YouTube musiqa | Baland ovozda musiqa |
+| 06 | 💬 Telegram klon | Android → PC |
+| 07 | 💚 WhatsApp klon | Android → PC |
+| 08 | 📦 APK boshqaruvi | O'rnatish, chiqarish |
+| 09 | 🔋 Batareya | Holat tekshirish |
+| 10 | 💻 ADB Shell | To'liq terminal |
+
+---
+
+## 📥 O'RNATISH
+
+### Kali Linux / Ubuntu / Debian
+
+```bash
+# 1. Kerakli paketlarni o'rnatish
+sudo apt update
+sudo apt install -y adb scrcpy nmap
+
+# 2. Dasturni yuklab olish
+git clone https://github.com/your-repo/razor-phone.git
+cd razor-phone
+
+# 3. O'rnatish
+chmod +x razor_phone.py
+
+# 4. Ishga tushirish
+python3 razor_phone.py
+
+
+
 ---
 
 ### 2. RAZOR PHONE - TO'LIQ DASTUR KODI
